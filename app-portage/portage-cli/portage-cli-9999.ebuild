@@ -23,7 +23,7 @@ src_unpack() {
 }
 
 src_configure() {
-	cargo_src_configure --package portage-cli
+	cargo_src_configure --package portage-cli --features sync-gix,redb,rich
 }
 
 src_install() {
