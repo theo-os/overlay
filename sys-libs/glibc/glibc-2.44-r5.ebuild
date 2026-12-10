@@ -1101,6 +1101,8 @@ src_prepare() {
 		fi
 	fi
 
+	eapply "${FILESDIR}"/CVE-2026-136270.patch
+
 	case ${CTARGET} in
 		m68*-aligned-*)
 			einfo "Applying utmp format fix for m68k with -maligned-int"
