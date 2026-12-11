@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<name>theos overlay</name>
+	</maintainer>
+	<use>
+		<flag name="hermetic">Install meson2hermetic (meson convert / check-toolchain) from PR #15462; already in the 9999 branch, patched into releases via files/</flag>
+	</use>
+</pkgmetadata>

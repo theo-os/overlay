@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>root@localhost</email>
+		<name>Local overlay maintainer</name>
+	</maintainer>
+	<longdescription>
+		RMUX is an async, typed terminal multiplexer engine written in
+		Rust. It implements a tmux-compatible command surface, runs as a
+		local daemon with client binaries, and ships a Rust SDK and a
+		ratatui widget. Web Share is an experimental, end-to-end encrypted
+		browser view of a pane or session.
+	</longdescription>
+	<use>
+		<flag name="kitty-keyboard">Enable the experimental Kitty keyboard protocol enhancements in rmux-core (opt-in upstream, not part of the default build; restart the daemon after rebuilding)</flag>
+	</use>
+	<upstream>
+		<remote-id type="github">Helvesec/rmux</remote-id>
+	</upstream>
+</pkgmetadata>
