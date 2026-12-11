@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>root@localhost</email>
+		<name>Local overlay maintainer</name>
+	</maintainer>
+	<use>
+		<flag name="readline">Enable readline support in the irecovery tool</flag>
+		<flag name="udev">Install udev rules for DFU/Recovery mode devices</flag>
+	</use>
+	<upstream>
+		<remote-id type="github">libimobiledevice/libirecovery</remote-id>
+	</upstream>
+</pkgmetadata>
