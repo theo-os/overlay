@@ -15,7 +15,7 @@ inherit check-reqs cmake flag-o-matic edo llvm-r2 toolchain-funcs zig
 DESCRIPTION="A robust, optimal, and maintainable programming language"
 HOMEPAGE="https://ziglang.org/ https://codeberg.org/ziglang/zig/"
 if [[ ${PV} == 9999 ]]; then
-	EGIT_REPO_URI="https://codeberg.org/tamnd/zig.git"
+	EGIT_REPO_URI="https://github.com/tamnd/zig.git"
 	EGIT_BRANCH="upstream/master"
 	inherit git-r3
 else
