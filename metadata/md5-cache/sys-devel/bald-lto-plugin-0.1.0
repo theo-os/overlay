@@ -1,0 +1,14 @@
+DEFINED_PHASES=compile install setup unpack
+DEPEND=llvm_slot_23? ( llvm-core/llvm:23= ) llvm_slot_24? ( llvm-core/llvm:24= )
+DESCRIPTION=Custom ELF ld-plugin LTO adapter for the Bald linker
+EAPI=8
+HOMEPAGE=https://github.com
+INHERIT=llvm-r2 toolchain-funcs flag-o-matic
+IUSE=+llvm_slot_23 llvm_slot_24
+KEYWORDS=~amd64 ~arm64 ~riscv
+LICENSE=Apache-2.0-with-LLVM-exceptions
+RDEPEND=llvm_slot_23? ( llvm-core/llvm:23= ) llvm_slot_24? ( llvm-core/llvm:24= )
+REQUIRED_USE=^^ ( llvm_slot_23 llvm_slot_24 )
+SLOT=0
+_eclasses_=flag-o-matic	fd3558f73f6503093adee69adf41020d	llvm-r2	9f39e8a89f8a2df22f02ed5f22714a13	llvm-utils	e7edb4086e31c8537574b263d899f826	multilib	fc812e8eb2170022c28272d80a1f9e77	toolchain-funcs	58a918e3a42d0156f010dcfd43725be5
+_md5_=79fbf05db4db57e142eadaabf3dca266

@@ -1,0 +1,14 @@
+BDEPEND=dev-lang/zig-bin:9999 >=dev-vcs/git-1.8.2.1[curl]
+DEFINED_PHASES=compile install unpack
+DEPEND=llvm? ( llvm-core/llvm:= llvm-core/clang:= llvm-core/lld:= )
+DESCRIPTION=A robust, optimal, and maintainable programming language
+EAPI=8
+HOMEPAGE=https://ziglang.org
+INHERIT=git-r3 multilib
+IUSE=+llvm
+LICENSE=MIT
+PROPERTIES=live
+RDEPEND=llvm? ( llvm-core/llvm:= llvm-core/clang:= llvm-core/lld:= ) !app-eselect/eselect-zig
+SLOT=9999
+_eclasses_=git-r3	989af4eb6ad3debdfcccb7cdedf6fd39	multilib	fc812e8eb2170022c28272d80a1f9e77	toolchain-funcs	58a918e3a42d0156f010dcfd43725be5
+_md5_=149658db1827d726e5c992af63b854e0

@@ -1,0 +1,14 @@
+BDEPEND=dev-build/cmake dev-lang/perl virtual/pkgconfig || ( >=dev-lang/rust-bin-1.99.0:* >=dev-lang/rust-1.99.0:* ) >=dev-vcs/git-1.8.2.1[curl]
+DEFINED_PHASES=compile configure install setup test unpack
+DESCRIPTION=AI coding agent. Native Rust TUI. Immediate startup, 60 FPS, low memory
+EAPI=8
+HOMEPAGE=https://github.com/tontinton/maki
+INHERIT=cargo git-r3
+IUSE=debug debug
+KEYWORDS=~amd64
+LICENSE=MIT
+PROPERTIES=live
+RDEPEND=dev-libs/wayland dev-vcs/git
+SLOT=0
+_eclasses_=cargo	e2e65b39712dbe4af71b532d3d26363b	flag-o-matic	fd3558f73f6503093adee69adf41020d	git-r3	989af4eb6ad3debdfcccb7cdedf6fd39	multiprocessing	45d0620f25c2f063ad6276ecd9ed9399	rust	d2da4aa614adc34eea872ca9a6173d0a	rust-toolchain	76468983281b0a7fc167ca224f84ecfd	toolchain-funcs	58a918e3a42d0156f010dcfd43725be5
+_md5_=979b95d3d5f93f63c8755897e12b0490

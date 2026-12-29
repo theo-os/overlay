@@ -1,0 +1,14 @@
+BDEPEND=llvm_slot_23? ( || ( dev-lang/rust-bin:9999[llvm_slot_23] dev-lang/rust:9999[llvm_slot_23] dev-lang/rust-bin:1.100.0[llvm_slot_23] dev-lang/rust:1.100.0[llvm_slot_23] dev-lang/rust-bin:1.99.1[llvm_slot_23] dev-lang/rust:1.99.1[llvm_slot_23] dev-lang/rust-bin:1.99.0[llvm_slot_23] dev-lang/rust:1.99.0[llvm_slot_23] ) ) >=dev-vcs/git-1.8.2.1[curl]
+DEFINED_PHASES=compile configure install setup test unpack
+DESCRIPTION=Fast linker for ELF, Mach-O, PE/COFF and WebAssembly
+EAPI=8
+HOMEPAGE=https://github.com/kevinheavey/bald
+INHERIT=cargo git-r3 llvm-r2
+IUSE=debug +llvm_slot_23 debug
+KEYWORDS=~amd64
+LICENSE=MIT
+PROPERTIES=live
+REQUIRED_USE=^^ ( llvm_slot_23 )
+SLOT=0
+_eclasses_=cargo	e2e65b39712dbe4af71b532d3d26363b	flag-o-matic	fd3558f73f6503093adee69adf41020d	git-r3	989af4eb6ad3debdfcccb7cdedf6fd39	llvm-r2	9f39e8a89f8a2df22f02ed5f22714a13	llvm-utils	e7edb4086e31c8537574b263d899f826	multilib	fc812e8eb2170022c28272d80a1f9e77	multiprocessing	45d0620f25c2f063ad6276ecd9ed9399	rust	d2da4aa614adc34eea872ca9a6173d0a	rust-toolchain	76468983281b0a7fc167ca224f84ecfd	toolchain-funcs	58a918e3a42d0156f010dcfd43725be5
+_md5_=ce99ba168da0abc773cf2d3b9edb5505

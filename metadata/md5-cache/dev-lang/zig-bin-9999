@@ -1,0 +1,11 @@
+BDEPEND=app-arch/xz-utils dev-libs/openssl net-misc/curl
+DEFINED_PHASES=install postinst postrm unpack
+DESCRIPTION=A robust, optimal, and maintainable programming language (nightly binary)
+EAPI=8
+HOMEPAGE=https://ziglang.org/
+LICENSE=MIT
+PROPERTIES=live
+RDEPEND=app-eselect/eselect-zig
+RESTRICT=mirror strip
+SLOT=9999
+_md5_=3a6300e9c76f5380a58c461da0bf8376
